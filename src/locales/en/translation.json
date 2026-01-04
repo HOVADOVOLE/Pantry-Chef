@@ -1,0 +1,86 @@
+{
+  "nav": {
+    "dashboard": "Dashboard",
+    "pantry": "My Pantry",
+    "recipes": "Cook",
+    "cookbook": "Cookbook",
+    "inspiration": "Inspiration",
+    "profile": "Profile",
+    "logout": "Log out"
+  },
+  "dashboard": {
+    "welcome": "Welcome to",
+    "subtitle": "your personal AI chef is ready to cook something special.",
+    "card_pantry_title": "My Pantry",
+    "card_pantry_desc": "Manage your ingredients.",
+    "card_cook_title": "Cook",
+    "card_cook_desc": "Let AI create a recipe.",
+    "card_cookbook_title": "Cookbook",
+    "card_cookbook_desc": "Your saved recipes.",
+    "total_count": "Recipes",
+    "card_community_title": "Inspiration",
+    "card_community_desc": "What are others cooking?"
+  },
+  "pantry": {
+    "title": "My Pantry",
+    "subtitle": "Enter ingredients you have at home.",
+    "input_placeholder": "Add ingredients (e.g. 'Eggs, Milk, Flour')...",
+    "add_btn": "Add",
+    "empty_title": "Your pantry is empty",
+    "empty_desc": "Add your first ingredients above.",
+    "my_items": "Your Items"
+  },
+  "generator": {
+    "title": "What are we cooking?",
+    "subtitle": "You have {{count}} ingredients in your pantry right now.",
+    "preferences_title": "Dietary Preferences (Optional)",
+    "generate_btn": "Generate Recipe",
+    "thinking_title": "Chef is thinking...",
+    "thinking_desc": "Combining your ingredients to create the perfect meal.",
+    "empty_error": "You must add at least one ingredient first.",
+    "your_recipe": "Your Personal Recipe",
+    "try_another": "Try Another",
+    "prefs": {
+      "low_cal": "Low Calorie",
+      "high_protein": "High Protein",
+      "vegetarian": "Vegetarian",
+      "quick": "Quick Meal"
+    }
+  },
+  "recipe": {
+    "ingredients": "Ingredients",
+    "steps": "Instructions",
+    "step_title": "Step {{number}}",
+    "save_btn": "Save to Cookbook",
+    "saved_btn": "Saved",
+    "portions": "servings",
+    "cooking_time": "min",
+    "macros": {
+      "calories": "Calories",
+      "protein": "Protein",
+      "carbs": "Carbs",
+      "fat": "Fat"
+    }
+  },
+  "cookbook": {
+    "title": "My Cookbook",
+    "subtitle": "Your favorite AI-generated recipes.",
+    "empty_title": "No saved recipes yet.",
+    "empty_desc": "Go to the \"Cook\" section and generate your first recipe!",
+    "total_count": "Recipes",
+    "open_btn": "Open"
+  },
+  "community": {
+    "title": "Community Inspiration",
+    "subtitle": "Discover what others are cooking.",
+    "view_btn": "View"
+  },
+  "common": {
+    "back": "Back",
+    "prev": "Prev",
+    "next": "Next",
+    "loading": "Loading...",
+    "success": "Success",
+    "error": "Something went wrong"
+  }
+}

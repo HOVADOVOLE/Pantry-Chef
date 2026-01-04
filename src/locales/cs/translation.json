@@ -1,0 +1,86 @@
+{
+  "nav": {
+    "dashboard": "Přehled",
+    "pantry": "Moje Spíž",
+    "recipes": "Uvařit",
+    "cookbook": "Kuchařka",
+    "inspiration": "Inspirace",
+    "profile": "Profil",
+    "logout": "Odhlásit se"
+  },
+  "dashboard": {
+    "welcome": "Vítej v",
+    "subtitle": "tvůj osobní AI šéfkuchař je připraven vykouzlit něco dobrého.",
+    "card_pantry_title": "Moje Spíž",
+    "card_pantry_desc": "Spravuj své zásoby.",
+    "card_cook_title": "Uvařit",
+    "card_cook_desc": "Nech AI vymyslet recept.",
+    "card_cookbook_title": "Kuchařka",
+    "card_cookbook_desc": "Tvé uložené recepty.",
+    "total_count": "Receptů",
+    "card_community_title": "Inspirace",
+    "card_community_desc": "Co vaří ostatní?"
+  },
+  "pantry": {
+    "title": "Moje Spíž",
+    "subtitle": "Zadej suroviny, které máš doma.",
+    "input_placeholder": "Přidej suroviny (např. 'Vejce, Mléko, Mouka')...",
+    "add_btn": "Přidat",
+    "empty_title": "Tvoje spíž je zatím prázdná",
+    "empty_desc": "Přidej první suroviny nahoře.",
+    "my_items": "Tvé zásoby"
+  },
+  "generator": {
+    "title": "Co dnes uvaříme?",
+    "subtitle": "Máš v tuto chvíli ve spíži {{count}} surovin.",
+    "preferences_title": "Dietní preference (volitelné)",
+    "generate_btn": "Vygenerovat recept",
+    "thinking_title": "Šéfkuchař přemýšlí...",
+    "thinking_desc": "Kombinuji tvé suroviny a vymýšlím to nejlepší jídlo.",
+    "empty_error": "Nejdříve musíš přidat alespoň jednu surovinu do spíže.",
+    "your_recipe": "Váš osobní recept",
+    "try_another": "Zkusit jiný",
+    "prefs": {
+      "low_cal": "Nízkokalorické",
+      "high_protein": "Vysokoproteinové",
+      "vegetarian": "Vegetariánské",
+      "quick": "Rychlovka"
+    }
+  },
+  "recipe": {
+    "ingredients": "Ingredience",
+    "steps": "Postup přípravy",
+    "step_title": "Krok {{number}}",
+    "save_btn": "Uložit do kuchařky",
+    "saved_btn": "Uloženo",
+    "portions": "porce",
+    "cooking_time": "min",
+    "macros": {
+      "calories": "Kalorie",
+      "protein": "Bílkoviny",
+      "carbs": "Sacharidy",
+      "fat": "Tuky"
+    }
+  },
+  "cookbook": {
+    "title": "Moje Kuchařka",
+    "subtitle": "Tvé oblíbené recepty vygenerované pomocí AI.",
+    "empty_title": "Zatím nemáš uložené žádné recepty.",
+    "empty_desc": "Běž do sekce \"Uvařit\" a vygeneruj si svůj první recept!",
+    "total_count": "Receptů",
+    "open_btn": "Otevřít"
+  },
+  "community": {
+    "title": "Komunitní Inspirace",
+    "subtitle": "Objev, co vaří ostatní, a nech se inspirovat.",
+    "view_btn": "Zobrazit"
+  },
+  "common": {
+    "back": "Zpět",
+    "prev": "Zpět",
+    "next": "Další",
+    "loading": "Načítání...",
+    "success": "Akce proběhla úspěšně",
+    "error": "Něco se pokazilo"
+  }
+}
