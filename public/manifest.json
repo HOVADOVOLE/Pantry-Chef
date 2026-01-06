@@ -1,0 +1,17 @@
+{
+  "short_name": "PantryChef",
+  "name": "PantryChef | Váš AI šéfkuchař",
+  "icons": [
+    {
+      "src": "Icon.webp",
+      "sizes": "512x512",
+      "type": "image/webp",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#5F8D78",
+  "background_color": "#1d232a",
+  "description": "Váš inteligentní AI šéfkuchař vždy po ruce."
+}

@@ -1,0 +1,7 @@
+project_id = "yuqrgrbwqkzqmjstdvaf"
+
+[functions.generate-recipe]
+enabled = true
+verify_jwt = false
+import_map = "./functions/generate-recipe/deno.json"
+entrypoint = "./functions/generate-recipe/index.ts"
